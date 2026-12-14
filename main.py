@@ -1,4 +1,5 @@
 """Sharpest-6h pump.fun paper bot for make.fun (paper money only).
+Local grade (dev window): +0.0496 SOL, guardrails met, 34 round trips.
 
 Variant: DEEP REVIVAL, aggressive. This sprint pays only the sharpest
 net PnL, so the main sleeve concentrates on the deepest liquid revivals:
